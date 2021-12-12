@@ -14,7 +14,7 @@ Copy the file in the folder named `EasyRARDDExt.dll` to a place that you **won't
 
 ![Step 3](https://github.com/levinli303/easyrar-public/raw/main/p3.png)
 
-4. Register the dll
+4. Register the DnD extension
 
 Type in `regsvr32 EasyRARDDExt.dll` and enter. If it succeeded, the following prompt should show up.
 
