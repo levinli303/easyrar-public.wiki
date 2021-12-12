@@ -20,4 +20,4 @@ Type in `regsvr32 EasyRARDDExt.dll` and enter. If it succeeded, the following pr
 
 ![Step 4](https://github.com/levinli303/easyrar-public/raw/main/p4.png)
 
-5. Now dragging to File Explorer should work now, if it doe not, try restarting Easy Unarchiver/Windows.
+5. Now dragging to File Explorer should start to work, if it doe not, try restarting Easy Unarchiver/Windows.
